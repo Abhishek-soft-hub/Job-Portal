@@ -25,6 +25,12 @@ public class GlobleExcptionHandler {
 		
 	}
 	
+	@ExceptionHandler(exception = JobPostingServiceException.class)
+	public ResponseEntity<String> JobPostingServiceException(JobPostingServiceException jobPostingServiceException){
+		return new ResponseEntity<String>(jobPostingServiceException.getMesaage(), jobPostingServiceException.getHttpStatus());
+		
+	}
+	
 	
 	
 	

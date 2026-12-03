@@ -15,6 +15,7 @@ import org.springframework.web.bind.annotation.RestController;
 
 import com.example.jobPlateForm.dto.UserDto;
 import com.example.jobPlateForm.entity.User;
+
 import com.example.jobPlateForm.service.UserService;
 
 @RestController
@@ -58,5 +59,7 @@ public class UserController {
 		return new ResponseEntity<List<User>>(userService.getAllUser(), HttpStatus.OK);
 
 	}
+	
+
 
 }

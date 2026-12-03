@@ -29,6 +29,7 @@ public class User {
 	private int userId;
 	@Column(unique = true, nullable = false)
 	private String email;
+	
 	private long mobileNumber;
 	@Column(nullable = false)
 	private String password;
